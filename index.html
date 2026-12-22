@@ -66,13 +66,13 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 .menu{display:none;flex:none;width:48px;height:48px;padding:0;border:1px solid var(--head);border-radius:2px;background:var(--bg);color:var(--head);cursor:pointer;place-items:center}
 .menu svg{display:block}.menu .x,.menu[aria-expanded=true] .bars{display:none}.menu[aria-expanded=true] .x{display:block}
 .menu:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.nav .only-s{display:none}
+.nav .only-s,.nav .only-m{display:none}
 .skip{position:absolute;left:16px;top:-80px;z-index:10;background:var(--head);color:#fff;padding:12px 20px}.skip:focus{top:8px}
 #main:focus{outline:none}
 @media(max-width:1000px){
 .menu{display:grid}.top .btn{margin-inline-start:auto}
 .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;margin:0;padding:6px max(5vw,16px) 14px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px -18px rgba(13,74,140,.45);max-height:calc(100vh - 90px);overflow-y:auto}
-.nav.open{display:flex}
+.nav.open{display:flex}.nav .only-m{display:block}
 .nav a{padding:12px 4px;font-size:17px;border-bottom:1px solid var(--line)}.nav a:last-child{border-bottom:0}.nav a::after{display:none}}
 @media(max-width:520px){.util .r{display:none}.top .wrap{gap:10px}.mark{gap:10px}.mark .cit{height:28px;padding-inline-start:10px}.mark img{width:40px;height:40px}.top .btn{padding:0 12px}}
 @media(max-width:359px){.top .btn{display:none}.menu{margin-inline-start:auto}.nav .only-s{display:block}}
@@ -85,7 +85,7 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
   <div class="wrap">
     <a class="mark" href="#top"><img src="seal.png" width="240" height="240" alt="ตรามหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ"><img class="cit cit-l" src="cit.png" width="1400" height="327" alt="วิทยาลัยเทคโนโลยีอุตสาหกรรม"><span class="txt"><strong>แขนงวิชาผลิตเครื่องจักรกล (PtET-M)</strong><small>สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี</small></span></a>
     <nav class="nav" id="nav" aria-label="เมนูหลัก">
-      <a href="#about">เกี่ยวกับหลักสูตร</a><a href="#future">การรับเข้า</a><a href="#cert">การรับรอง</a><a href="#students">นักศึกษาปัจจุบัน</a><a href="#news">ข่าวสาร</a><a href="#contact">ติดต่อ</a><a class="only-s" href="#apply">สมัครเรียน</a>
+      <a href="#about">เกี่ยวกับหลักสูตร</a><a href="#future">การรับเข้า</a><a href="#cert">การรับรอง</a><a class="only-m" href="#fees">ค่าเล่าเรียนและทุน</a><a href="#students">นักศึกษาปัจจุบัน</a><a href="#news">ข่าวสาร</a><a class="only-m" href="#faq">คำถามที่พบบ่อย</a><a class="only-m" href="#travel">การเดินทาง</a><a href="#contact">ติดต่อ</a><a class="only-s" href="#apply">สมัครเรียน</a>
     </nav>
     <a class="btn" href="#apply">สมัครเรียน</a>
     <button class="menu" id="menuBtn" type="button" aria-label="เปิดเมนู" aria-controls="nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -249,6 +249,15 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 .path .meta b{display:block;font-size:24px;font-weight:600}.path .meta span{font-size:13px;color:var(--mute)}
 @media(max-width:900px){.paths{grid-template-columns:1fr}.path{border-inline-start:0;border-top:1px solid var(--line)}.path:first-child{border-top:0}}
 </style>
+<style>
+.cmph{scroll-margin-top:20px;margin:clamp(48px,6vw,72px) 0 20px;font-size:24px;color:var(--head)}
+.cmp{width:100%;border-collapse:collapse;table-layout:fixed;font-size:16px}
+.cmp th,.cmp td{text-align:start;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--line)}
+.cmp thead th{color:#fff;font-weight:600;background:var(--blue)}.cmp thead th:last-child{background:var(--teal)}
+.cmp tbody th{font-weight:500;color:var(--mute);padding-inline-start:0}.cmp small{font-weight:400}
+.more2{display:flex;flex-wrap:wrap;gap:8px 28px;margin:24px 0 0}.more2 a{padding:8px 0;font-weight:500}
+@media(max-width:600px){.cmp{font-size:15px}.cmp th,.cmp td{padding:12px 8px}.cmp tbody th{overflow-wrap:anywhere}}
+</style>
 <section class="band" id="future">
   <div class="wrap">
     <div class="sechead"><div><div class="eyebrow">การรับเข้าศึกษา</div><h2>คุณสมบัติผู้สมัครตามวุฒิการศึกษา</h2></div><p>ทุกเส้นทางได้รับปริญญาวิศวกรรมศาสตรบัณฑิต (วิศวกรรมต้นแบบและเทคโนโลยี) แขนงวิชาผลิตเครื่องจักรกล</p></div>
@@ -265,10 +274,23 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
       </article>
       <article class="path rec">
         <div class="tag">แนะนำสำหรับผู้สำเร็จ ปวส.</div><div class="who">ปวส.</div><div class="prog">หลักสูตรเทียบโอน 3 ปี</div>
-        <ul><li>สาขาช่างอุตสาหกรรมทุกสาขา หรือสาขาที่เทียบเท่า</li><li>เรียนวิชาปรับพื้นฐานช่วงภาคฤดูร้อนปีที่ 1 (ไม่นับหน่วยกิต)</li><li>สามารถสมัครหลักสูตร 4 ปีได้เช่นกัน</li></ul>
+        <ul><li>ประเภทวิชาอุตสาหกรรม กลุ่มวิชาเครื่องกล ได้แก่ เทคนิคเครื่องกล (เทคนิคเครื่องกลอุตสาหกรรม) ช่างยนต์ (เครื่องกลอุตสาหกรรม) ช่างกลโรงงาน (เครื่องจักรกลอัตโนมัติ, ซ่อมบำรุงเครื่องจักร) และเขียนแบบเครื่องกล</li><li>เกรดเฉลี่ยสะสม (GPAX) 3 ภาคการศึกษา ไม่ต่ำกว่า 2.00 <a href="https://www.admission.kmutnb.ac.th/sites/default/files/2026-09/datarubviteepiset2570-innovation.pdf#page=25" target="_blank" rel="noopener">เอกสารรับสมัคร หน้า 25 (PDF)</a></li><li>เรียนวิชาปรับพื้นฐานช่วงภาคฤดูร้อนปีที่ 1 (ไม่นับหน่วยกิต)</li><li>สามารถสมัครหลักสูตร 4 ปีได้เช่นกัน</li></ul>
         <div class="meta"><div><b>3 ปี</b><span>ระยะเวลา</span></div><div><b>136</b><span>หน่วยกิต</span></div></div>
       </article>
     </div>
+    <h3 class="cmph" id="compare">เปรียบเทียบหลักสูตร 4 ปี กับเทียบโอน 3 ปี</h3>
+    <table class="cmp">
+      <thead><tr><td></td><th scope="col">หลักสูตร 4 ปี</th><th scope="col">เทียบโอน 3 ปี</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">วุฒิผู้สมัคร</th><td>ม.6 / ปวช. (ปวส. สมัครได้)</td><td>ปวส. (แนะนำ)</td></tr>
+        <tr><th scope="row">หน่วยกิตรวม</th><td>145 หน่วยกิต</td><td>136 หน่วยกิต</td></tr>
+        <tr><th scope="row">วิชาเฉพาะแขนง</th><td>33 หน่วยกิต</td><td>31 หน่วยกิต</td></tr>
+        <tr><th scope="row">ฝึกงานในสถานประกอบการ</th><td>สหกิจศึกษา 540 ชั่วโมง (7 หน่วยกิต)</td><td>ฝึกประสบการณ์วิชาชีพ 240 ชั่วโมง</td></tr>
+        <tr><th scope="row">วิชาปรับพื้นฐาน<br><small>ไม่นับหน่วยกิต</small></th><td>เฉพาะผู้มีวุฒิ ปวช.</td><td>ภาคฤดูร้อนปีที่ 1</td></tr>
+        <tr><th scope="row">ปริญญาที่ได้รับ</th><td colspan="2">วิศวกรรมศาสตรบัณฑิต แขนงวิชาผลิตเครื่องจักรกล เหมือนกันทั้งสองหลักสูตร</td></tr>
+      </tbody>
+    </table>
+    <p class="more2"><a href="#fees">ค่าเล่าเรียนและทุนการศึกษา</a><a href="#faq">คำถามที่พบบ่อย</a><a href="#travel">การเดินทางมาภาควิชา</a></p>
   </div>
 </section>
 
@@ -338,6 +360,38 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 </section>
 
 <style>
+.feegrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.feebig{font-size:clamp(34px,4.4vw,52px);font-weight:600;line-height:1.1;color:var(--head)}.feebig small{font-size:.4em;font-weight:500;color:var(--mute);margin-inline-start:8px}
+.feet{width:100%;border-collapse:collapse;margin-top:20px}.feet th,.feet td{text-align:start;padding:12px 0;border-bottom:1px solid #d3deeb}.feet th{font-weight:400}.feet td{text-align:end;font-weight:600;white-space:nowrap}
+.feegrid h3{color:var(--head);font-size:22px;margin-bottom:14px}.feegrid p{margin:0 0 12px}
+.fnote{font-size:14px;color:var(--mute);margin-top:16px!important}
+.fund{background:#fff;padding:clamp(22px,3vw,32px)}.fund a{display:inline-block;padding:8px 0;font-weight:500}
+@media(max-width:860px){.feegrid{grid-template-columns:1fr}}
+</style>
+<section class="band soft" id="fees">
+  <div class="wrap">
+    <div class="sechead"><div><div class="eyebrow">ค่าใช้จ่าย</div><h2>ค่าเล่าเรียนและทุนการศึกษา</h2></div></div>
+    <div class="feegrid">
+      <div>
+        <h3>ค่าบำรุงการศึกษา โครงการปกติ</h3>
+        <div class="feebig">25,000<small>บาทต่อภาคการศึกษา</small></div>
+        <table class="feet">
+          <tr><th scope="row">ค่าขึ้นทะเบียนนักศึกษา ระดับปริญญาตรี</th><td>3,000 บาท</td></tr>
+          <tr><th scope="row">ค่าประกันอุบัติเหตุ</th><td>500 บาท</td></tr>
+          <tr><th scope="row">ค่าบัตรประจำตัวนักศึกษา</th><td>200 บาท</td></tr>
+        </table>
+        <p class="fnote">อ้างอิง<a href="https://www.admission.kmutnb.ac.th/sites/default/files/2026-09/datarubviteepiset2570-innovation.pdf" target="_blank" rel="noopener">เอกสารรับสมัคร มจพ. ผู้เข้าศึกษาปีการศึกษา 2570 (PDF)</a> หน้า 13, 25 และ 32–33 อัตราอาจเปลี่ยนแปลง โปรดตรวจสอบประกาศของมหาวิทยาลัยก่อนชำระเงิน</p>
+      </div>
+      <div class="fund">
+        <h3>ทุนการศึกษาและเงินกู้ยืม</h3>
+        <p>มหาวิทยาลัยมีหน่วยงานดูแลทุนการศึกษา กยศ. และ กรอ. ตรวจสอบคุณสมบัติและช่วงเวลาเปิดรับได้จากประกาศของแต่ละปี</p>
+        <p><a href="https://www.kmutnb.ac.th/student.aspx" target="_blank" rel="noopener">ข้อมูลสำหรับนักศึกษา มจพ. (ทุน กยศ. กรอ.) →</a><br><a href="https://www.studentloan.or.th/" target="_blank" rel="noopener">กองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
 .sched{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .sched li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
 .sched time{font-weight:600;white-space:nowrap;color:var(--head)}
@@ -375,6 +429,52 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
   <div class="wrap">
     <div class="sechead"><div><div class="eyebrow">ข่าวสาร</div><h2>ข่าวประชาสัมพันธ์</h2></div><p class="sample" id="newsNote">ข่าวด้านล่างเป็นตัวอย่าง จะแทนที่ด้วยข้อมูลจาก Google Sheet ของสาขา</p></div>
     <div class="news" id="newsList"></div>
+  </div>
+</section>
+
+<style>
+.faq{max-width:860px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;gap:20px;padding:18px 0;font-size:18px;font-weight:500;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font-size:24px;line-height:1.2;color:var(--org);flex:none}.faq details[open] summary::after{content:"–"}
+.faq summary:hover{color:var(--head)}.faq summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.faq p{margin:0 0 20px;max-width:68ch;color:#333}
+</style>
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="sechead"><div><div class="eyebrow">สำหรับผู้สนใจสมัคร</div><h2>คำถามที่พบบ่อย</h2></div></div>
+    <div class="faq">
+      <details><summary>จบ ปวส. ควรเลือกหลักสูตร 3 ปี หรือ 4 ปี</summary><p>แนะนำหลักสูตรเทียบโอน 3 ปี ซึ่งออกแบบสำหรับผู้สำเร็จ ปวส. เรียน 136 หน่วยกิต หากต้องการเรียนหลักสูตร 4 ปี ก็สมัครได้เช่นกัน ทั้งสองหลักสูตรได้รับปริญญาเดียวกัน <a href="#compare">ดูตารางเปรียบเทียบ</a></p></details>
+      <details><summary>จบ ม.6 ไม่มีพื้นฐานช่าง สมัครได้ไหม</summary><p>สมัครได้ โดยต้องผ่านรายวิชากลุ่มสาระคณิตศาสตร์ วิทยาศาสตร์และเทคโนโลยี รวมกันไม่น้อยกว่า 30 หน่วยกิต ในหลักสูตรมีวิชาปฏิบัติงานสร้างเครื่องจักรกลต่อเนื่อง 4 ภาคการศึกษา</p></details>
+      <details><summary>ใบ กว. คืออะไร เรียนจบแล้วขอได้ไหม</summary><p>ใบ กว. คือใบอนุญาตประกอบวิชาชีพวิศวกรรมควบคุมที่ออกโดยสภาวิศวกร หลักสูตรนี้ได้รับการรับรองปริญญาในสาขาวิศวกรรมเครื่องกล สำหรับผู้เข้าศึกษาปีการศึกษา 2570–2574 ผู้สำเร็จการศึกษาจึงมีสิทธิ์ยื่นขอรับใบอนุญาตตามหลักเกณฑ์ของสภาวิศวกร <a href="#cert">ดูใบรับรอง</a></p></details>
+      <details><summary>ได้ฝึกงานกับสถานประกอบการไหม</summary><p>ได้ หลักสูตร 4 ปีมีสหกิจศึกษา 540 ชั่วโมง ส่วนหลักสูตรเทียบโอน 3 ปีมีการฝึกประสบการณ์วิชาชีพ 240 ชั่วโมง</p></details>
+      <details><summary>วิชาปรับพื้นฐานคืออะไร</summary><p>เป็นวิชาเตรียมความพร้อมที่ไม่นับหน่วยกิต ผู้มีวุฒิ ปวช. เรียนวิชาปรับพื้นฐานงานออกแบบและสร้างเครื่องจักรกล ส่วนหลักสูตรเทียบโอนเรียนในภาคฤดูร้อนปีที่ 1</p></details>
+      <details><summary>เรียนจบแล้วทำงานอะไรได้บ้าง</summary><p>เช่น วิศวกรฝ่ายผลิต วิศวกรฝ่ายออกแบบและพัฒนา วิศวกรประสานงานโครงการ ผู้ช่วยสอนหรือผู้ช่วยวิจัย บุคลากรทางการศึกษา และประกอบอาชีพอิสระ</p></details>
+      <details><summary>สมัครเรียนได้ที่ไหน และตอนนี้เปิดรอบใด</summary><p>สมัครผ่านระบบรับสมัครของ มจพ. ยกเว้น TCAS รอบที่ 3 สมัครผ่าน mytcas.com รอบที่เปิดอยู่แสดงใน<a href="#apply">ส่วนการสมัคร</a> สอบถามกลุ่มงานรับเข้าศึกษา โทร <a href="tel:025552000,1626">02-555-2000 ต่อ 1626, 1627</a></p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,4vw,56px)}
+.tgrid iframe{display:block;width:100%;height:100%;min-height:360px;border:0;background:#e6edf5}
+.tlist{margin:0 0 24px}.tlist dt{font-weight:600;color:var(--head)}.tlist dd{margin:4px 0 18px;color:#333}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}}
+</style>
+<section class="band soft" id="travel">
+  <div class="wrap">
+    <div class="sechead"><div><div class="eyebrow">แผนที่</div><h2>การเดินทางมาภาควิชา</h2></div></div>
+    <div class="tgrid">
+      <div>
+        <dl class="tlist">
+          <dt>จุดหมาย</dt><dd>อาคาร 62 ชั้น 1 อยู่ในกลุ่มอาคารวิทยาลัยเทคโนโลยีอุตสาหกรรม (อาคาร 62–69) มจพ. กรุงเทพฯ เข้าทางถนนประชาราษฎร์ 1 ใกล้สะพานพระราม 7</dd>
+          <dt>รถไฟฟ้า MRT สายสีม่วง</dt><dd>ลงสถานีบางซ่อน (ประมาณ 2.7 กม.) หรือสถานีวงศ์สว่าง (ประมาณ 3.2 กม.) แล้วต่อรถมาที่มหาวิทยาลัย</dd>
+          <dt>เมื่อถึงมหาวิทยาลัย</dt><dd>ดูตำแหน่งอาคารได้จาก<a href="https://www.kmutnb.ac.th/getattachment/contact-us/bangkok_1/kmuntb_bkk_map_02-67.jpeg.aspx?lang=th-TH" target="_blank" rel="noopener">แผนผัง มจพ. กรุงเทพฯ</a></dd>
+        </dl>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=13.819048,100.514366" target="_blank" rel="noopener">เปิดเส้นทางใน Google Maps</a>
+      </div>
+      <iframe title="แผนที่ มจพ. กรุงเทพฯ" src="https://www.google.com/maps?q=13.819048,100.514366&amp;z=16&amp;hl=th&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
   </div>
 </section>
 
@@ -503,7 +603,7 @@ const tcas = [
   {r:1,cf:["2027-03-10","2027-03-11"],items:[
     ["โควตาเรียนดี/โครงการ Portfolio/โควตาอื่น ๆ ครั้งที่ 1","2026-09-01","2026-11-10"],
     ["โควตาเรียนดี/โครงการ Portfolio/โควตาอื่น ๆ ครั้งที่ 2","2026-11-24","2027-01-05"],
-    ["โควตานวัตกรรมหรือสิ่งประดิษฐ์","2026-10-01","2027-01-11"],
+    ["โควตานวัตกรรมหรือสิ่งประดิษฐ์","2026-10-01","2027-01-10"],
     ["โควตาหุ่นยนต์","2026-10-01","2027-01-11"]]},
   {r:2,cf:["2027-05-03","2027-05-04"],items:[
     ["โควตากีฬา/ศิลปวัฒนธรรม","2026-10-10","2027-01-20"],
