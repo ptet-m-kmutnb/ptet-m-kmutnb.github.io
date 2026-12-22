@@ -4,6 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>แขนงวิชาผลิตเครื่องจักรกล (PtET-M) มจพ.</title>
+<meta name="description" content="หลักสูตรวิศวกรรมศาสตรบัณฑิต แขนงวิชาผลิตเครื่องจักรกล (PtET-M) วิทยาลัยเทคโนโลยีอุตสาหกรรม มจพ. รับ ม.6 ปวช. ปวส. หลักสูตร 4 ปี และเทียบโอน 3 ปี ได้รับการรับรองปริญญาจากสภาวิศวกร">
+<link rel="canonical" href="https://ptet-m-kmutnb.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="PtET-M มจพ.">
+<meta property="og:title" content="แขนงวิชาผลิตเครื่องจักรกล (PtET-M) มจพ.">
+<meta property="og:description" content="หลักสูตรวิศวกรรมศาสตรบัณฑิต แขนงวิชาผลิตเครื่องจักรกล (PtET-M) วิทยาลัยเทคโนโลยีอุตสาหกรรม มจพ. รับ ม.6 ปวช. ปวส. หลักสูตร 4 ปี และเทียบโอน 3 ปี ได้รับการรับรองปริญญาจากสภาวิศวกร">
+<meta property="og:url" content="https://ptet-m-kmutnb.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d4a8c">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <meta name="claude:search" content="เว็บไซต์ทางการของแขนงวิชาผลิตเครื่องจักรกล สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี ผู้เข้าชมดูรายละเอียดหลักสูตร ใบรับรองปริญญาจากสภาวิศวกร คุณสมบัติผู้สมัครตามวุฒิ ข่าวประชาสัมพันธ์ และกำหนดการ หน้าตาเรียบหรูแบบเว็บองค์กร พื้นขาว ตัวอักษรสีดำ เส้นบางสีส้ม และภาพลายเส้นเครื่องกลึง">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -50,19 +63,32 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 .nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:1px;background:var(--acc);transform:scaleX(0);transition:transform .2s}
 .nav a:hover::after{transform:scaleX(1)}
 @media(max-width:1320px){.mark .txt{display:none}}
-@media(max-width:1000px){.nav{display:none}.top .btn{margin-inline-start:auto}}
-@media(max-width:520px){.util .r{display:none}.mark .cit{height:32px}.mark img{width:40px;height:40px}.top .btn{padding:0 16px}}
+.menu{display:none;flex:none;width:48px;height:48px;padding:0;border:1px solid var(--head);border-radius:2px;background:var(--bg);color:var(--head);cursor:pointer;place-items:center}
+.menu svg{display:block}.menu .x,.menu[aria-expanded=true] .bars{display:none}.menu[aria-expanded=true] .x{display:block}
+.menu:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.nav .only-s{display:none}
+.skip{position:absolute;left:16px;top:-80px;z-index:10;background:var(--head);color:#fff;padding:12px 20px}.skip:focus{top:8px}
+#main:focus{outline:none}
+@media(max-width:1000px){
+.menu{display:grid}.top .btn{margin-inline-start:auto}
+.nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;margin:0;padding:6px max(5vw,16px) 14px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px -18px rgba(13,74,140,.45);max-height:calc(100vh - 90px);overflow-y:auto}
+.nav.open{display:flex}
+.nav a{padding:12px 4px;font-size:17px;border-bottom:1px solid var(--line)}.nav a:last-child{border-bottom:0}.nav a::after{display:none}}
+@media(max-width:520px){.util .r{display:none}.top .wrap{gap:10px}.mark{gap:10px}.mark .cit{height:28px;padding-inline-start:10px}.mark img{width:40px;height:40px}.top .btn{padding:0 12px}}
+@media(max-width:359px){.top .btn{display:none}.menu{margin-inline-start:auto}.nav .only-s{display:block}}
 .notice{background:var(--navy);color:#fff;padding:10px max(5vw,16px);font-size:15px;display:none}
 .notice .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}.notice a{color:#ffb48c;font-weight:600;text-decoration:underline}
 </style>
-<div class="util"><div class="wrap"><span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span><span class="r"><span>โทร 02-555-2000 ต่อ 6426</span><a href="https://www.facebook.com/profile.php?id=100057220789121" target="_blank" rel="noopener">Facebook</a><a href="https://mm.cit.kmutnb.ac.th/" target="_blank" rel="noopener">เว็บภาควิชา</a></span></div></div>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+<div class="util"><div class="wrap"><span>มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</span><span class="r"><a href="tel:025552000,6426">โทร 02-555-2000 ต่อ 6426</a><a href="https://www.facebook.com/profile.php?id=100057220789121" target="_blank" rel="noopener">Facebook</a><a href="https://mm.cit.kmutnb.ac.th/" target="_blank" rel="noopener">เว็บภาควิชา</a></span></div></div>
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="#top"><img src="seal.png" alt="ตรามหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ"><img class="cit cit-l" src="cit.png" alt="วิทยาลัยเทคโนโลยีอุตสาหกรรม"><span class="txt"><strong>แขนงวิชาผลิตเครื่องจักรกล (PtET-M)</strong><small>สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี</small></span></a>
-    <nav class="nav" aria-label="เมนูหลัก">
-      <a href="#about">เกี่ยวกับหลักสูตร</a><a href="#future">การรับเข้า</a><a href="#cert">การรับรอง</a><a href="#students">นักศึกษาปัจจุบัน</a><a href="#news">ข่าวสาร</a><a href="#contact">ติดต่อ</a>
+    <a class="mark" href="#top"><img src="seal.png" width="240" height="240" alt="ตรามหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ"><img class="cit cit-l" src="cit.png" width="1400" height="327" alt="วิทยาลัยเทคโนโลยีอุตสาหกรรม"><span class="txt"><strong>แขนงวิชาผลิตเครื่องจักรกล (PtET-M)</strong><small>สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี</small></span></a>
+    <nav class="nav" id="nav" aria-label="เมนูหลัก">
+      <a href="#about">เกี่ยวกับหลักสูตร</a><a href="#future">การรับเข้า</a><a href="#cert">การรับรอง</a><a href="#students">นักศึกษาปัจจุบัน</a><a href="#news">ข่าวสาร</a><a href="#contact">ติดต่อ</a><a class="only-s" href="#apply">สมัครเรียน</a>
     </nav>
     <a class="btn" href="#apply">สมัครเรียน</a>
+    <button class="menu" id="menuBtn" type="button" aria-label="เปิดเมนู" aria-controls="nav" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
 </header>
 <div class="notice" id="notice" role="status"><div class="wrap"><span id="noticeText"></span><a href="#apply">ดูรายละเอียดการสมัคร →</a></div></div>
@@ -95,6 +121,7 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(3){border-inline-start:0;padding-inline-start:0}.figs div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:560px){.dw .lbl{display:none}.tb{display:none}}
 </style>
+<main id="main" tabindex="-1">
 <section class="band hero" id="top">
   <div class="wrap">
     <div class="grid">
@@ -105,7 +132,7 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
         <div class="cta"><a class="btn" href="#future">ข้อมูลการรับเข้าศึกษา</a><a class="btn line" href="#students">สำหรับนักศึกษาปัจจุบัน</a></div>
       </div>
       <figure class="sheet" id="heroFig" style="margin:0">
-        <img class="heroimg" id="heroImg" src="hero.jpg" alt="นักศึกษาแขนงวิชาผลิตเครื่องจักรกลปฏิบัติงานกับเครื่องมือกลในโรงงาน">
+        <img class="heroimg" id="heroImg" src="hero.jpg" width="1280" height="800" fetchpriority="high" alt="นักศึกษาแขนงวิชาผลิตเครื่องจักรกลปฏิบัติงานกับเครื่องมือกลในโรงงาน">
         <svg class="dw" viewBox="0 0 640 400" role="img" aria-label="ภาพลายเส้นเครื่องกลึงพร้อมเส้นบอกขนาด">
           <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="var(--d)"/></marker></defs>
           <g stroke="var(--d)" stroke-width="1.6" stroke-linejoin="round" fill="var(--f)">
@@ -258,7 +285,7 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 </style>
 <section class="band soft certsec" id="cert">
   <div class="wrap grid">
-    <a class="frame" href="cert.jpg" target="_blank" rel="noopener"><img src="cert.jpg" alt="ใบรับรองปริญญาจากสภาวิศวกร หลักสูตรวิศวกรรมศาสตรบัณฑิต แขนงวิชาผลิตเครื่องจักรกล หลักสูตรปรับปรุง พ.ศ. 2570"></a>
+    <a class="frame" href="cert.jpg" target="_blank" rel="noopener"><img src="cert.jpg" width="1179" height="841" loading="lazy" alt="ใบรับรองปริญญาจากสภาวิศวกร หลักสูตรวิศวกรรมศาสตรบัณฑิต แขนงวิชาผลิตเครื่องจักรกล หลักสูตรปรับปรุง พ.ศ. 2570"></a>
     <div>
       <div class="eyebrow">การรับรองหลักสูตร</div>
       <h2>ได้รับการรับรองปริญญาจากสภาวิศวกร</h2>
@@ -279,7 +306,6 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 .applybox .round{border-inline-start:1px solid var(--line);background:var(--head-soft)}
 .applybox .round small{display:block;color:var(--mute);font-size:14px}.applybox .round b{display:block;font-size:clamp(24px,3vw,32px);font-weight:600;line-height:1.25;margin:8px 0 10px}
 .applybox p{color:var(--mute);margin:14px 0 28px;max-width:52ch}
-#roundList div.closed{opacity:.55}#roundList div.closed span:last-child{color:var(--mute)}
 #roundList div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #d3deeb;font-size:15px}#roundList div span:last-child{white-space:nowrap;color:var(--head);font-weight:600}
 .tcas{border-top:1px solid var(--line)}
 .tr{display:grid;grid-template-columns:9em minmax(0,1fr) 10em;gap:0 24px;padding:20px 0;border-bottom:1px solid var(--line)}
@@ -306,7 +332,7 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
     <ol class="tnote">
       <li>โควตาเรียนดี/โควตาพื้นที่ กำหนดการสมัครของแต่ละคณะแตกต่างกัน โปรดตรวจสอบจากประกาศรับสมัครของคณะอีกครั้ง</li>
       <li>ยืนยันสิทธิ์เฉพาะหลักสูตรปริญญาตรี 4–5 ปี</li>
-      <li>อ่านรายละเอียดเพิ่มเติมและสมัครเรียนได้ที่ <a href="https://admission.kmutnb.ac.th/" target="_blank" rel="noopener">admission.kmutnb.ac.th</a> · กลุ่มงานรับเข้าศึกษา โทร <span style="white-space:nowrap">02-555-2000 ต่อ 1626, 1627</span></li>
+      <li>อ่านรายละเอียดเพิ่มเติมและสมัครเรียนได้ที่ <a href="https://admission.kmutnb.ac.th/" target="_blank" rel="noopener">admission.kmutnb.ac.th</a> · กลุ่มงานรับเข้าศึกษา โทร <a href="tel:025552000,1626" style="white-space:nowrap">02-555-2000 ต่อ 1626, 1627</a></li>
     </ol>
   </div>
 </section>
@@ -352,22 +378,23 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
   </div>
 </section>
 
+</main>
+
 <style>
 .foot{background:var(--soft);color:var(--ink);border-top:3px solid var(--acc);padding-bottom:28px}
 .foot a{color:var(--ink);text-decoration:none}.foot a:hover{color:var(--acc-ink)}
 .fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.1fr) minmax(0,.8fr);gap:40px}
 .foot h3{font-size:15px;font-weight:600;color:var(--head);margin-bottom:14px}.foot p{margin:0 0 8px;color:#333;font-size:15px}
 .logos{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-bottom:20px}.wm{display:inline-block}.wm img{display:block;width:160px;height:auto}.logos .citw{display:block;width:220px;height:auto}
-.blank{display:inline-block;min-width:9em;border-bottom:1px dashed #999;color:#777}
 .copy{border-top:1px solid var(--line);margin-top:44px;padding-top:20px;font-size:13px;color:var(--mute)}
 @media(max-width:860px){.fgrid{grid-template-columns:1fr}}
 </style>
 <footer class="band foot" id="contact">
   <div class="wrap">
     <div class="fgrid">
-      <div><div class="logos"><span class="wm"><img src="kmutnb.png" alt="KMUTNB Invention to Innovation"></span><img class="citw" src="cit.png" alt="วิทยาลัยเทคโนโลยีอุตสาหกรรม"></div><p>แขนงวิชาผลิตเครื่องจักรกล สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี ภาควิชาเทคโนโลยีวิศวกรรมเครื่องกล วิทยาลัยเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</p></div>
-      <div><h3>ติดต่อภาควิชา</h3><p>ภาควิชาเทคโนโลยีวิศวกรรมเครื่องกล อาคาร 62 ชั้น 1</p><p>1518 ถนนประชาราษฎร์ 1 แขวงวงศ์สว่าง เขตบางซื่อ กรุงเทพฯ 10800</p><p>โทร <span style="white-space:nowrap">02-555-2000 ต่อ 6426</span></p><p>อีเมล <span class="blank">ใส่อีเมล</span></p></div>
-      <div><h3>ลิงก์ที่เกี่ยวข้อง</h3><p><a href="https://www.facebook.com/profile.php?id=100057220789121" target="_blank" rel="noopener">Facebook: MM Kmutnb</a></p><p><a href="https://mm.cit.kmutnb.ac.th/" target="_blank" rel="noopener">เว็บภาควิชา</a></p><p><a id="peLink" href="#contact">แขนงวิชาวิศวกรรมต้นแบบ</a></p></div>
+      <div><div class="logos"><span class="wm"><img src="kmutnb.png" width="640" height="171" alt="KMUTNB Invention to Innovation"></span><img class="citw" src="cit.png" width="1400" height="327" alt="วิทยาลัยเทคโนโลยีอุตสาหกรรม"></div><p>แขนงวิชาผลิตเครื่องจักรกล สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี ภาควิชาเทคโนโลยีวิศวกรรมเครื่องกล วิทยาลัยเทคโนโลยีอุตสาหกรรม มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</p></div>
+      <div><h3>ติดต่อภาควิชา</h3><p>ภาควิชาเทคโนโลยีวิศวกรรมเครื่องกล อาคาร 62 ชั้น 1</p><p>1518 ถนนประชาราษฎร์ 1 แขวงวงศ์สว่าง เขตบางซื่อ กรุงเทพฯ 10800</p><p>โทร <a href="tel:025552000,6426" style="white-space:nowrap">02-555-2000 ต่อ 6426</a></p><p id="mailRow" hidden>อีเมล <a id="mailLink"></a></p></div>
+      <div><h3>ลิงก์ที่เกี่ยวข้อง</h3><p><a href="https://www.facebook.com/profile.php?id=100057220789121" target="_blank" rel="noopener">Facebook: MM Kmutnb</a></p><p><a href="https://mm.cit.kmutnb.ac.th/" target="_blank" rel="noopener">เว็บภาควิชา</a></p><p id="peRow" hidden><a id="peLink">แขนงวิชาวิศวกรรมต้นแบบ</a></p></div>
     </div>
     <div class="copy">ข้อมูลหลักสูตรอ้างอิงจากหลักสูตรวิศวกรรมศาสตรบัณฑิต สาขาวิชาวิศวกรรมต้นแบบและเทคโนโลยี (หลักสูตรปรับปรุง พ.ศ. 2570)</div>
   </div>
@@ -413,7 +440,7 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 .applybox{border:0;box-shadow:0 0 0 1px var(--line)}
 .applybox .round{background:var(--blue);color:#fff;border:0}
 .applybox .round small{color:#cfe0f3}.applybox .round b{color:#fff}
-#roundList div{border-top-color:rgba(255,255,255,.2)}#roundList div span:last-child{color:#ffd1b5}#roundList div.closed span:last-child{color:#a9c2de}
+#roundList div{border-top-color:rgba(255,255,255,.2)}#roundList div span:last-child{color:#ffd1b5}
 .tcas{border-top:0}
 .tr{border-inline-start:6px solid var(--c);padding-inline:20px;margin-bottom:10px;border-bottom:0;background:var(--cs)}
 .tr.r1{--c:var(--blue);--cs:var(--blue-soft)}.tr.r2{--c:var(--gold);--cs:var(--gold-soft)}.tr.r3{--c:var(--teal);--cs:var(--teal-soft)}.tr.r4{--c:var(--red);--cs:var(--red-soft)}
@@ -454,7 +481,7 @@ const jobs = ["วิศวกรฝ่ายผลิต","วิศวกร�
 const parts = [["ศึกษาทั่วไป","#b9c4d0"],["วิชาแกน","#6f8196"],["วิชาชีพบังคับ","#111111"],["เฉพาะแขนง PtET-M","#e2621f"],["สหกิจศึกษา","#f2b48f"],["เลือกเสรี","#dde3ea"]];
 const plan4 = [24,42,33,33,7,6], plan3 = [24,42,33,31,0,6];
 
-let settings = {apply_url:"https://admission.kmutnb.ac.th/",round_name:"",round_deadline:"",banner_on:"",banner_text:"",pe_url:""};
+let settings = {apply_url:"https://admission.kmutnb.ac.th/",round_name:"",round_deadline:"",banner_on:"",banner_text:"",pe_url:"",email:""};
 let news = [
   {date:"2026-12-01",category:"ประชาสัมพันธ์",title:"หลักสูตรปรับปรุง พ.ศ. 2570 ได้รับการรับรองปริญญาจากสภาวิศวกร",summary:"ผู้เข้าศึกษาปีการศึกษา 2570–2574 มีสิทธิ์ขอรับใบอนุญาตประกอบวิชาชีพวิศวกรรมควบคุม สาขาวิศวกรรมเครื่องกล",link:"",image:"cert.jpg"},
   {date:"2026-11-20",category:"กิจกรรม",title:"ตัวอย่างข่าวกิจกรรมของสาขา",summary:"พื้นที่สำหรับข่าวกิจกรรม เช่น การเยี่ยมชมโรงงาน หรือการแข่งขันของนักศึกษา",link:"",image:""},
@@ -532,15 +559,18 @@ function renderDynamic(){
     const d = toDate(settings.round_deadline); document.getElementById("roundDate").textContent = d ? "ปิดรับสมัคร "+thDate(d) : ""; }
   else {
     const all = tcas.flatMap(g=>g.items.map(it=>({r:g.r,n:it[0],a:toDate(it[1]),b:toDate(it[2])})));
-    const rounds = [...new Set(all.filter(x=>x.a<=td&&td<=x.b).map(x=>x.r))];
-    const open = all.filter(x=>rounds.includes(x.r)&&x.a<=td).sort((x,y)=>x.r-y.r||x.a-y.a);
+    const open = all.filter(x=>x.a<=td&&td<=x.b).sort((x,y)=>x.r-y.r||x.b-y.b);
+    const rounds = [...new Set(open.map(x=>x.r))];
     if(open.length){ document.getElementById("roundName").textContent = "TCAS รอบที่ "+rounds.join(", ");
-      document.getElementById("roundList").innerHTML = open.map(x=>{ const st = td>x.b ? "ปิดรับแล้ว" : (td<x.a ? "เริ่ม "+thS(x.a) : "ถึง "+thS(x.b)); return `<div class="${td>x.b?'closed':''}"><span>${esc(x.n)}</span><span>${esc(st)}</span></div>`; }).join("");
+      document.getElementById("roundList").innerHTML = open.map(x=>`<div><span>${esc(x.n)}</span><span>ถึง ${esc(thS(x.b))}</span></div>`).join("");
       document.getElementById("roundDate").textContent = "ตรวจสอบคุณสมบัติและรายละเอียดในประกาศรับสมัครก่อนสมัคร"; }
   }
   if(/^(1|true|yes|on|เปิด)$/i.test(settings.banner_on) && settings.banner_text){
     document.getElementById("noticeText").textContent = settings.banner_text; document.getElementById("notice").style.display="block"; }
-  const pe = safeUrl(settings.pe_url); if(pe){ const a=document.getElementById("peLink"); a.href=pe; a.target="_blank"; a.rel="noopener"; }
+  const pe = safeUrl(settings.pe_url); if(pe){ document.getElementById("peRow").hidden=false; const a=document.getElementById("peLink"); a.href=pe; a.target="_blank"; a.rel="noopener"; }
+
+  const mail = String(settings.email||"").trim();
+  if(/^[^\s@<>?]+@[^\s@<>?]+\.[^\s@<>?]+$/.test(mail)){ const a=document.getElementById("mailLink"); a.href="mailto:"+mail; a.textContent=mail; document.getElementById("mailRow").hidden=false; }
 
   const cutoff = new Date(); cutoff.setMonth(cutoff.getMonth()-6);
   const list = news.map(n=>({...n,d:toDate(n.date)})).filter(n=>n.title && (!n.d || n.d>=cutoff)).sort((a,b)=>(b.d||0)-(a.d||0)).slice(0,6);
@@ -557,8 +587,8 @@ function renderDynamic(){
     return `<li class="${cls}"><time>${esc(thRange(e.d,e.e2))}</time><div>${esc(e.title)}${e.audience?`<span class="tag">${esc(e.audience)}</span>`:""}</div></li>`;
   }).join("") : `<li class="empty">ยังไม่มีกำหนดการ</li>`;
 
-  document.getElementById("links").innerHTML = links.filter(l=>l.label).map(l=>{ const u=safeUrl(l.url);
-    return u?`<a href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(l.label)}</span><span aria-hidden="true">→</span></a>`:`<a href="#students" aria-disabled="true"><span>${esc(l.label)}</span><span class="sample">ยังไม่ใส่ลิงก์</span></a>`;
+  document.getElementById("links").innerHTML = links.filter(l=>l.label && safeUrl(l.url)).map(l=>{ const u=safeUrl(l.url);
+    return `<a href="${esc(u)}" target="_blank" rel="noopener"><span>${esc(l.label)}</span><span aria-hidden="true">→</span></a>`;
   }).join("");
 }
 
@@ -634,6 +664,15 @@ if(sh && !reduce && matchMedia("(hover:hover)").matches){
   sh.addEventListener("mousemove",e=>{ const r=sh.getBoundingClientRect(); const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5; sh.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`; });
   sh.addEventListener("mouseleave",()=>{ sh.style.transform=""; });
 }
+
+/* เมนูบนมือถือ */
+const nav = document.getElementById("nav"), mb = document.getElementById("menuBtn");
+const setMenu = o => { nav.classList.toggle("open",o); mb.setAttribute("aria-expanded",String(o)); mb.setAttribute("aria-label",o?"ปิดเมนู":"เปิดเมนู"); };
+mb.addEventListener("click", ()=>setMenu(mb.getAttribute("aria-expanded")!=="true"));
+nav.addEventListener("click", e=>{ if(e.target.closest("a")) setMenu(false); });
+document.addEventListener("click", e=>{ if(!e.target.closest(".top")) setMenu(false); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape" && nav.classList.contains("open")){ setMenu(false); mb.focus(); } });
+matchMedia("(min-width:1001px)").addEventListener("change", ()=>setMenu(false));
 
 /* แถบเมนูมีเงาเมื่อเลื่อน + ปุ่มกลับด้านบน */
 const top = document.querySelector(".top"), tt = document.getElementById("toTop");

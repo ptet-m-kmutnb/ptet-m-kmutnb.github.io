@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ptet-m-kmutnb.github.io/sitemap.xml
