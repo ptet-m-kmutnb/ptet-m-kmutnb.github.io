@@ -1,0 +1,3 @@
+# ไม่เผยแพร่ไฟล์คู่มือภายในขึ้นเว็บ GitHub Pages
+exclude:
+  - CLAUDE.md
